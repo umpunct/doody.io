@@ -1170,6 +1170,15 @@
     "score": 3322.9
   },
   {
+    "characterId": "us-mal-ganis-bawolstank",
+    "character": "Bawolstank",
+    "realm": "mal-ganis",
+    "region": "us",
+    "date": "2026-12-26",
+    "timestamp": "2026-12-26T09:33:06.906Z",
+    "score": 3322.9
+  },
+  {
     "characterId": "us-mal-ganis-doodypoop",
     "character": "Doodypoop",
     "realm": "mal-ganis",
@@ -2337,6 +2346,15 @@
     "region": "us",
     "date": "2026-12-25",
     "timestamp": "2026-12-26T00:58:21.478Z",
+    "score": 3546.6
+  },
+  {
+    "characterId": "us-mal-ganis-doodypoop",
+    "character": "Doodypoop",
+    "realm": "mal-ganis",
+    "region": "us",
+    "date": "2026-12-26",
+    "timestamp": "2026-12-26T09:33:06.906Z",
     "score": 3546.6
   },
   {
@@ -3510,6 +3528,15 @@
     "score": 3890.6
   },
   {
+    "characterId": "us-mal-ganis-doodypoopy",
+    "character": "Doodypoopy",
+    "realm": "mal-ganis",
+    "region": "us",
+    "date": "2026-12-26",
+    "timestamp": "2026-12-26T09:33:06.906Z",
+    "score": 3890.6
+  },
+  {
     "characterId": "us-mal-ganis-doodyysoup",
     "character": "Doodyysoup",
     "realm": "mal-ganis",
@@ -4680,6 +4707,15 @@
     "score": 3923.4
   },
   {
+    "characterId": "us-mal-ganis-doodyysoup",
+    "character": "Doodyysoup",
+    "realm": "mal-ganis",
+    "region": "us",
+    "date": "2026-12-26",
+    "timestamp": "2026-12-26T09:33:06.906Z",
+    "score": 3923.4
+  },
+  {
     "characterId": "us-sargeras-zellaraa",
     "character": "Zellaraa",
     "realm": "sargeras",
@@ -5766,6 +5802,15 @@
     "region": "us",
     "date": "2026-12-25",
     "timestamp": "2026-12-26T00:58:21.478Z",
+    "score": 3658.6
+  },
+  {
+    "characterId": "us-sargeras-zellaraa",
+    "character": "Zellaraa",
+    "realm": "sargeras",
+    "region": "us",
+    "date": "2026-12-26",
+    "timestamp": "2026-12-26T09:33:06.906Z",
     "score": 3658.6
   }
 ]
